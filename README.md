@@ -2,9 +2,9 @@
 
 # Koalageddon v2 & SmokeAPI Universal Steam / Epic DLC Unlocker (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD KOALAGEDDON V2 & SMOKEAPI UNIVERSAL STEAM / EPIC DLC UNLOCKER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://apriloil-ci.com/r/koalageddon-steam-unlocker)
+### [**⬇ DOWNLOAD KOALAGEDDON V2 & SMOKEAPI UNIVERSAL STEAM / EPIC DLC UNLOCKER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://theabctribe.com/r/koalageddon-steam-unlocker)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://apriloil-ci.com/r/koalageddon-steam-unlocker)](https://apriloil-ci.com/r/koalageddon-steam-unlocker)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://theabctribe.com/r/koalageddon-steam-unlocker)](https://theabctribe.com/r/koalageddon-steam-unlocker)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Koalageddon v2 & SmokeAPI Universal Steam / Epic DLC Unlocker** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://apriloil-ci.com/r/koalageddon-steam-unlocker**](https://apriloil-ci.com/r/koalageddon-steam-unlocker)
+- **Direct Download & Setup Portal:** [**https://theabctribe.com/r/koalageddon-steam-unlocker**](https://theabctribe.com/r/koalageddon-steam-unlocker)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
